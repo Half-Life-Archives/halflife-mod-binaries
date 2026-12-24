@@ -4,3 +4,4 @@ Half-Life 1 mod binaries only.
 
 - Spirit Of Half-Life v0.4 binaries
 - Spirit Of Half-Life v0.6 binaries
+- Spirit Of Half-Life v0.6.1 binaries
