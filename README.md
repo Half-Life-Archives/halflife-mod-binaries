@@ -2,7 +2,7 @@
 
 ## About The Project
 
-This repository is a subset of [Half-Life 1 mod archives](https://github.com/malortie/halflife-mod-archives) and only includes each mod's game binaries. Useful for decompilation projects and/or for quickly viewing and comparing checksums. See [Releases](https://github.com/malortie/halflife-mod-binaries/releases) for downloads.
+This repository is a subset of [Half-Life 1 mod archives](https://github.com/Half-Life-Archives/halflife-mod-archives) and only includes each mod's game binaries. Useful for decompilation projects and/or for quickly viewing and comparing checksums. See [Releases](https://github.com/Half-Life-Archives/halflife-mod-binaries/releases) for downloads.
 
 ## Included
 
